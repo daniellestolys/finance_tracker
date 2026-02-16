@@ -2,15 +2,10 @@
     error_reporting(E_ALL);
     ini_set('display_errors', 1);
     
-    /*
-    $host = "sql113.infinityfree.com";
-    $username = "if0_41120190";
-    $password = "";
-    $dbname = "if0_41120190_store_db";
-    */
+   
     $host = 'localhost';
     $username='dani';
-    $password = 'SQLpw8510!';
+    $password = '';
     $dbname = 'finance_tracker';
 
     //===Try to connect with PDO (modern, cleaner)
@@ -30,4 +25,5 @@
         echo "Database connection failed: " . $e->getMessage();
         exit(1);
     }
+
 ?>
